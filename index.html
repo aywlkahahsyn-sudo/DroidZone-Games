@@ -3,49 +3,64 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DroidZone | عالم الألعاب</title>
+<title>DroidZone</title>
 
 <style>
-* {
-    box-sizing: border-box;
-}
-
 body {
+    background: #101114;
+    color: white;
+    font-family: Arial;
+    text-align: center;
     margin: 0;
-    background: #080b14;
-    color: white;
-    font-family: Arial, sans-serif;
 }
-
 header {
-    padding: 25px 18px;
-    background: linear-gradient(120deg, #111a35, #241044);
-    border-bottom: 1px solid #34305e;
-}
-
-.logo {
-    font-size: 28px;
+    background: #17191f;
+    padding: 25px;
+    color: #00e070;
+    font-size: 30px;
     font-weight: bold;
-    color: #8b70ff;
 }
-
-.logo span {
-    color: white;
+video {
+    width: 92%;
+    max-width: 700px;
+    border-radius: 15px;
+    margin-top: 20px;
 }
+</style>
+</head>
 
-header p {
-    color: #b9b5d3;
-    margin-bottom: 0;
-}
+<body>
 
-.container {
-    max-width: 950px;
-    margin: auto;
-    padding: 20px 15px;
-}
+<header>DroidZone</header>
 
-.welcome {
-    background: linear-gradient(120deg, #171b36, #24164a);
-    border: 1px solid #39316e;
-    border-radius: 18px;
-    padding: 25px 18
+<h2>مرحبا بك في DroidZone</h2>
+
+<h2>🎬 المقطع الأول</h2>
+<video controls>
+<source src="https://enmglttzvlzvkoanfjby.supabase.co/storage/v1/object/public/games/VID_20261115_025305_464.mp4" type="video/mp4">
+</video>
+
+<h2>🎬 المقطع الثاني</h2>
+<video controls>
+<source src="https://enmglttzvlzvkoanfjby.supabase.co/storage/v1/object/public/games/video2.mp4.mp4" type="video/mp4">
+</video>
+
+<h2>🎮 أقسام ألعاب الهاتف</h2>
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:15px;">
+<a href="#action">🔫 أكشن</a>
+<a href="#racing">🏎️ سباق</a>
+<a href="#sports">⚽ رياضة</a>
+<a href="#horror">👻 رعب</a>
+<a href="#puzzle">🧩 ألغاز</a>
+<a href="#adventure">🗺️ مغامرات</a>
+</div>
+
+<section id="action">
+<h2>ألعاب الأكشن</h2>
+<h3>🚀 Astro Loop</h3>
+<a href="https://f-droid.org/en/packages/com.astroloop.game/">تحميل اللعبة</a>
+</section>
+
+</body>
+</html>
