@@ -3,71 +3,49 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DroidZone</title>
+<title>DroidZone | عالم الألعاب</title>
+
 <style>
+* {
+    box-sizing: border-box;
+}
+
 body {
-  background: #101114;
-  color: white;
-  font-family: Arial;
-  text-align: center;
-  margin: 0;
+    margin: 0;
+    background: #080b14;
+    color: white;
+    font-family: Arial, sans-serif;
 }
+
 header {
-  background: #17191f;
-  padding: 25px;
-  color: #00e676;
-  font-size: 30px;
-  font-weight: bold;
+    padding: 25px 18px;
+    background: linear-gradient(120deg, #111a35, #241044);
+    border-bottom: 1px solid #34305e;
 }
-video {
-  width: 92%;
-  max-width: 700px;
-  border-radius: 15px;
-  margin-top: 30px;
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #8b70ff;
 }
-</style>
-</head>
-<body>
 
-<header>DroidZone</header>
+.logo span {
+    color: white;
+}
 
-<h2>مرحباً بك في DroidZone</h2>
-<h2 style="color:#00e676;">🎮 أقسام الألعاب</h2>
+header p {
+    color: #b9b5d3;
+    margin-bottom: 0;
+}
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:15px;">
+.container {
+    max-width: 950px;
+    margin: auto;
+    padding: 20px 15px;
+}
 
-<a href="#action" style="background:#17191f;color:white;padding:22px;border-radius:12px;text-decoration:none;">🔫 أكشن</a>
-
-<a href="#racing" style="background:#17191f;color:white;padding:22px;border-radius:12px;text-decoration:none;">🏎️ سباق</a>
-
-<a href="#sports" style="background:#17191f;color:white;padding:22px;border-radius:12px;text-decoration:none;">⚽ رياضة</a>
-
-<a href="#horror" style="background:#17191f;color:white;padding:22px;border-radius:12px;text-decoration:none;">👻 رعب</a>
-
-<a href="#puzzle" style="background:#17191f;color:white;padding:22px;border-radius:12px;text-decoration:none;">🧩 ألغاز</a>
-
-<a href="#adventure" style="background:#17191f;color:white;padding:22px;border-radius:12px;text-decoration:none;">🗺️ مغامرات</a>
-
-</div>
-<section id="action" style="padding:20px;">
-<h2 style="color:#00e676;">🔫 ألعاب الأكشن</h2>
-
-<div style="background:#17191f;padding:18px;border-radius:15px;margin:15px 0;">
-
-<h3>🚀 Astro Loop</h3>
-
-<p>لعبة إطلاق نار فضائية ومغامرات.</p>
-
-<p>📦 الحجم: 50 MB</p>
-<p>📱 Android 7 أو أحدث</p>
-<p>🎮 الإصدار: 1.5</p>
-
-<a href="https://f-droid.org/en/packages/com.astroloop.game/"
-style="display:block;background:#00e676;color:black;padding:15px;border-radius:10px;text-decoration:none;font-weight:bold;">
-صفحة تحميل اللعبة
-</a>
-
-</div>
-</section>
-</body>
-</html>
+.welcome {
+    background: linear-gradient(120deg, #171b36, #24164a);
+    border: 1px solid #39316e;
+    border-radius: 18px;
+    padding: 25px 18
