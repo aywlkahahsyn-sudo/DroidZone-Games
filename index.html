@@ -1,18 +1,188 @@
-<section class="videos-section">
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DroidZone | عالم الألعاب</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080b14;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #111827;
+  padding: 22px;
+  text-align: center;
+  border-bottom: 2px solid #00d9ff;
+}
+
+header h1 {
+  color: #00d9ff;
+  margin: 0;
+  font-size: 32px;
+}
+
+header p {
+  color: #aaa;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 17px;
+  background: #151d2b;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 55px 15px;
+}
+
+.hero h2 {
+  font-size: 30px;
+  color: #00d9ff;
+}
+
+.hero p {
+  color: #bbb;
+}
+
+.section {
+  padding: 25px 15px;
+}
+
+.section h2 {
+  color: #00d9ff;
+  border-right: 4px solid #00d9ff;
+  padding-right: 12px;
+}
+
+.games-container,
+.videos-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.card {
+  background: #151d2b;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  border: 1px solid #26364a;
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card h3 {
+  color: white;
+}
+
+.download {
+  display: inline-block;
+  background: #00bde8;
+  color: #00111a;
+  padding: 11px 25px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.video-card {
+  background: #151d2b;
+  border-radius: 15px;
+  padding: 12px;
+  border: 1px solid #26364a;
+}
+
+.video-card video {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.video-card h3 {
+  text-align: center;
+}
+
+footer {
+  background: #111827;
+  text-align: center;
+  padding: 25px;
+  color: #999;
+  margin-top: 35px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🎮 DroidZone</h1>
+  <p>عالم الألعاب بين يديك</p>
+</header>
+
+<nav>
+  <a href="#home">الرئيسية</a>
+  <a href="#games">الألعاب</a>
+  <a href="#videos">المقاطع</a>
+</nav>
+
+<section class="hero" id="home">
+  <h2>مرحباً بك في DroidZone</h2>
+  <p>اكتشف أحدث الألعاب والمقاطع في مكان واحد</p>
+</section>
+
+<section class="section" id="games">
+  <h2>🎮 الألعاب</h2>
+
+  <div class="games-container">
+
+    <div class="card">
+      <h3>قريباً</h3>
+      <p>سيتم إضافة الألعاب قريباً</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section" id="videos">
   <h2>🎬 أحدث المقاطع</h2>
 
   <div class="videos-container">
 
     <div class="video-card">
-      <video controls playsinline>
+      <video controls playsinline preload="metadata">
         <source src="videos/video1.mp4" type="video/mp4">
+        متصفحك لا يدعم الفيديو.
       </video>
       <h3>المقطع الأول</h3>
     </div>
 
     <div class="video-card">
-      <video controls playsinline>
+      <video controls playsinline preload="metadata">
         <source src="videos/video2.mp4" type="video/mp4">
+        متصفحك لا يدعم الفيديو.
       </video>
       <h3>المقطع الثاني</h3>
     </div>
@@ -20,30 +190,9 @@
   </div>
 </section>
 
-<style>
-.videos-section {
-  padding: 20px;
-  color: white;
-}
+<footer>
+  <p>© 2026 DroidZone - جميع الحقوق محفوظة</p>
+</footer>
 
-.videos-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 20px;
-}
-
-.video-card {
-  background: #171717;
-  padding: 12px;
-  border-radius: 15px;
-}
-
-.video-card video {
-  width: 100%;
-  border-radius: 12px;
-}
-
-.video-card h3 {
-  text-align: center;
-}
-</style>
+</body>
+</html>
